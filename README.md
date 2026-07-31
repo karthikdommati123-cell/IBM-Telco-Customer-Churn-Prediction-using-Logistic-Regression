@@ -134,26 +134,6 @@ Although the tuned threshold significantly improved Recall, it reduced Accuracy 
 
 Therefore, the default threshold (**0.50**) was retained because it provided a better balance for the project's objective.
 
-## Project Structure
-
-IBM-Telco-Customer-Churn-Prediction/
-│
-├── data/
-│   └── Telco_Customer_Churn.csv
-│
-├── notebooks/
-│   └── IBM_Telco_Customer_Churn_Prediction.ipynb
-│
-├── images/
-│   ├── roc_curve.png
-│   ├── confusion_matrix.png
-│   └── threshold_tuning.png
-│
-├── README.md
-├── requirements.txt
-├── LICENSE
-└── .gitignore
-
 ## Skills Demonstrated
 
 - Data Cleaning
