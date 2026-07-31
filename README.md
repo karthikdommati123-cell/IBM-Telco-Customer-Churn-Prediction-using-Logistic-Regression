@@ -176,9 +176,3 @@ This project demonstrates the complete Machine Learning lifecycle for solving a 
 
 The model achieved strong predictive performance while illustrating important Machine Learning concepts such as feature selection, probability-based classification, ROC-AUC evaluation, and threshold tuning. The project also emphasizes how business objectives influence model evaluation and decision-making beyond traditional accuracy metrics.
 
-
-**Developed by:** Your Name
-
-GitHub: https://github.com/yourusername
-
-LinkedIn: https://linkedin.com/in/yourprofile
